@@ -1,0 +1,61 @@
+<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgK" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <clipPath id="clipK"><rect x="140" y="14" width="120" height="212" rx="18"/></clipPath>
+  </defs>
+
+  <rect width="400" height="240" fill="url(#bgK)"/>
+
+  <!-- decorative leaves -->
+  <g fill="#ffffff" opacity="0.08">
+    <path d="M40 200 C 10 190 0 160 15 140 C 40 155 45 180 40 200 Z"/>
+    <path d="M360 60 C 390 50 400 20 385 0 C 360 15 355 40 360 60 Z"/>
+  </g>
+
+  <!-- phone frame -->
+  <rect x="136" y="10" width="128" height="220" rx="22" fill="#0f172a"/>
+  <rect x="140" y="14" width="120" height="212" rx="18" fill="#ffffff"/>
+
+  <g clip-path="url(#clipK)">
+    <!-- status bar -->
+    <rect x="140" y="14" width="120" height="16" fill="#14532d"/>
+    <text x="148" y="25" font-family="Arial, sans-serif" font-size="6" fill="#ffffff">9:41</text>
+    <text x="240" y="25" font-family="Arial, sans-serif" font-size="6" fill="#ffffff">100%</text>
+
+    <!-- app header -->
+    <rect x="140" y="30" width="120" height="30" fill="#16a34a"/>
+    <text x="150" y="49" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#ffffff">Krishi Sakhi</text>
+    <circle cx="248" cy="45" r="6" fill="#facc15"/>
+    <text x="248" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#14532d">!</text>
+
+    <!-- weather card -->
+    <rect x="148" y="66" width="104" height="34" rx="8" fill="#dcfce7"/>
+    <circle cx="164" cy="83" r="9" fill="#fbbf24"/>
+    <text x="180" y="80" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#14532d">28°C · Sunny</text>
+    <text x="180" y="90" font-family="Arial, sans-serif" font-size="6" fill="#166534">Good day for irrigation</text>
+
+    <!-- crop advisory cards -->
+    <rect x="148" y="106" width="104" height="36" rx="8" fill="#ffffff" stroke="#bbf7d0"/>
+    <circle cx="162" cy="124" r="9" fill="#22c55e"/>
+    <text x="176" y="120" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#14532d">Paddy — Week 6</text>
+    <text x="176" y="130" font-family="Arial, sans-serif" font-size="6" fill="#65a30d">Apply nitrogen top dressing</text>
+
+    <rect x="148" y="146" width="104" height="36" rx="8" fill="#ffffff" stroke="#bbf7d0"/>
+    <circle cx="162" cy="164" r="9" fill="#f59e0b"/>
+    <text x="176" y="160" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#14532d">Pest Alert</text>
+    <text x="176" y="170" font-family="Arial, sans-serif" font-size="6" fill="#b45309">Stem borer risk: moderate</text>
+
+    <!-- bottom nav -->
+    <rect x="140" y="196" width="120" height="30" fill="#f0fdf4"/>
+    <circle cx="164" cy="211" r="7" fill="#16a34a"/>
+    <circle cx="200" cy="211" r="7" fill="#bbf7d0"/>
+    <circle cx="236" cy="211" r="7" fill="#bbf7d0"/>
+  </g>
+
+  <rect x="136" y="10" width="128" height="220" rx="22" fill="none" stroke="#0f172a" stroke-width="3"/>
+
+  <text x="24" y="24" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#dcfce7" letter-spacing="1">FARMER ADVISORY APP</text>
+</svg>
